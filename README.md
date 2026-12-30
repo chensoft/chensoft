@@ -8,7 +8,10 @@
 
 😊 Check out my repos and feel free to reach out!
 
-![github contribution grid snake animation](https://raw.githubusercontent.com/chensoft/chensoft/output/github-contribution-grid-snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chensoft/chensoft/output/profile-night-view.svg">
+  <img alt="3D city of my GitHub contributions" src="https://raw.githubusercontent.com/chensoft/chensoft/output/profile-season-animate.svg">
+</picture>
 
 ## Games
 
